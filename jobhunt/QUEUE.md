@@ -1,4 +1,4 @@
-# Job queue — updated 2026-12-03
+# Job queue — updated 2026-12-04
 
 45 roles waiting. Run `python jobhunt/apply_assist.py` to open and pre-fill them, then solve the captcha and press Submit yourself.
 
@@ -42,7 +42,7 @@
 | 63 |  | anthropic | AI Outcomes Manager, Industries | Austin, TX; Chicago, IL; New York City,  | $265,000 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5068570008) |
 | 63 |  | anthropic | AI Outcomes Manager, Financial Services | Austin, TX; Chicago, IL; San Francisco,  | $265,000 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5391062008) |
 | 63 |  | anthropic | AI Outcomes Manager, Strategic Tech (Spanish-speaking) | Austin, TX; Chicago, IL; San Francisco,  | $265,000 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5465639008) |
-| 63 | 🆕 | anthropic | AI Outcomes Manager, Life Sciences | Austin, TX; Boston, MA; Chicago, IL; San | $265,000 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5498624008) |
+| 63 |  | anthropic | AI Outcomes Manager, Life Sciences | Austin, TX; Boston, MA; Chicago, IL; San | $265,000 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5498624008) |
 | 58 |  | deepgram | Staff Product Manager, AI Applications | USA - Remote | $268,000 | [apply](https://jobs.ashbyhq.com/Deepgram/9762d2a1-3d07-4e65-a0bb-6ed8162ca7d5/application) |
 | 58 |  | honeycomb | Staff AI Operations Lead | Remote - United States | $265,000 | [apply](https://job-boards.greenhouse.io/honeycomb/jobs/5449331008) |
 | 55 |  | dropbox | Director, Strategic AI Partnerships | Remote - US: San Francisco, CA | $342,700 | [apply](https://jobs.dropbox.com/listing/8048844?gh_jid=8048844) |
