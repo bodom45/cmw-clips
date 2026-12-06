@@ -1,4 +1,4 @@
-# Job queue — updated 2026-12-05
+# Job queue — updated 2026-12-06
 
 45 roles waiting. Run `python jobhunt/apply_assist.py` to open and pre-fill them, then solve the captcha and press Submit yourself.
 
