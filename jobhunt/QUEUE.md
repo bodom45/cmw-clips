@@ -1,4 +1,4 @@
-# Job queue — updated 2026-12-06
+# Job queue — updated 2026-12-08
 
 45 roles waiting. Run `python jobhunt/apply_assist.py` to open and pre-fill them, then solve the captcha and press Submit yourself.
 
@@ -13,6 +13,7 @@
 | 88 |  | writer | AI transformation lead (Central) | Chicago, IL / Austin, TX | $198,000 | [apply](https://jobs.ashbyhq.com/WRITER/bb04804e-6332-4a89-8651-b962ca529fd7/application) |
 | 88 |  | writer | AI deployment engineer (Central) | Chicago, IL / Austin, TX | $184,000 | [apply](https://jobs.ashbyhq.com/WRITER/6ac02771-059b-490b-960b-f5616f255b65/application) |
 | 88 |  | samsara | AI Engineer, Customer Success | Remote - Austin; Remote - CA; Remote - C | $160,200 | [apply](https://www.samsara.com/company/careers/roles/8024110?gh_jid=8024110) |
+| 88 | 🆕 | twilio | Manager, RevOps Business Automation (AI Workflows & GTM Systems) | Remote - US | not listed | [apply](https://job-boards.greenhouse.io/twilio/jobs/8460569) |
 | 80 |  | openai | Cyber Partner Applied AI Architect | Washington, DC / US - Remote | $375,000 | [apply](https://jobs.ashbyhq.com/openai/aa22d0b6-38e9-4853-aff6-bc891ccc9747/application) |
 | 80 |  | openai | Applied AI Delivery Lead | US - Remote | $335,000 | [apply](https://jobs.ashbyhq.com/openai/2c531790-726c-4d39-b3bd-900c59a09a4d/application) |
 | 80 |  | samsara | Senior Manager, Software Engineering - AI Developer Productivity (Dev Agents and SRE AI) | Remote - US | $290,000 | [apply](https://www.samsara.com/company/careers/roles/8374911?gh_jid=8374911) |
@@ -36,7 +37,6 @@
 | 70 |  | reddit | Product Manager, AI Foundations | Remote - United States | $365,100 | [apply](https://job-boards.greenhouse.io/reddit/jobs/8367400) |
 | 70 |  | cresta | AI Success Manager  | United States (Remote) | $215,000 | [apply](https://job-boards.greenhouse.io/cresta/jobs/4675710008) |
 | 70 |  | deepgram | People AI Operations Specialist | USA - Remote / San Francisco, CA / Ann A | $150,000 | [apply](https://jobs.ashbyhq.com/Deepgram/dbf72159-6a8f-4825-ae7c-124cfda76de4/application) |
-| 70 |  | asana | Customer Success Manager (AI Success Architect) | US - Remote | $148,800 | [apply](https://www.asana.com/jobs/apply/8349347?gh_jid=8349347) |
 | 70 |  | supabase | Partner Solutions Architect, AI Builder  | Remote, AMER | not listed | [apply](https://jobs.ashbyhq.com/supabase/282d1dfb-b162-4ce4-a938-c4b2173230e0/application) |
 | 63 |  | anthropic | AI Outcomes Manager, Strategic Tech | Austin, TX; Chicago, IL; New York City,  | $320,000 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5082455008) |
 | 63 |  | anthropic | AI Outcomes Manager, Industries | Austin, TX; Chicago, IL; New York City,  | $265,000 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5068570008) |
