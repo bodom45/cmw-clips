@@ -1,4 +1,4 @@
-# Job queue — updated 2026-12-11
+# Job queue — updated 2026-12-12
 
 42 roles waiting. Run `python jobhunt/apply_assist.py` to open and pre-fill them, then solve the captcha and press Submit yourself.
 
@@ -29,7 +29,7 @@
 | 80 |  | future | Applied AI Engineer | Remote  | $250,000 | [apply](https://job-boards.greenhouse.io/future/jobs/4745515005) |
 | 80 |  | deepgram | SDET, Agentic AI (Desktop Apps) | USA - Remote | $250,000 | [apply](https://jobs.ashbyhq.com/Deepgram/4a6b5eb2-4720-4ec8-8d7d-4ae0f7bbe2cc/application) |
 | 80 |  | cresta | Senior Forward Deployed Engineer (AI Agent) | United States (Remote) | $235,000 | [apply](https://job-boards.greenhouse.io/cresta/jobs/4759347008) |
-| 80 | 🆕 | dropbox | Senior Atlassian Cloud Engineer, Confluence & AI Enablement | Remote - US: Select locations | $219,400 | [apply](https://jobs.dropbox.com/listing/8301489?gh_jid=8301489) |
+| 80 |  | dropbox | Senior Atlassian Cloud Engineer, Confluence & AI Enablement | Remote - US: Select locations | $219,400 | [apply](https://jobs.dropbox.com/listing/8301489?gh_jid=8301489) |
 | 80 |  | cresta | Senior Technical Product Marketing Manager, AI Agent | New York, United, States (Hybrid); San F | $150,000 | [apply](https://job-boards.greenhouse.io/cresta/jobs/5460669008) |
 | 80 |  | supabase | Head of AI Native Operations | Remote, Global | not listed | [apply](https://jobs.ashbyhq.com/supabase/9c04bc60-78a1-4529-950d-4704ab475764/application) |
 | 76 |  | anthropic | Staff Software Engineer, GTM AI Engineering  | Remote-Friendly (Travel-Required) | San  | $405,000 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5390966008) |
