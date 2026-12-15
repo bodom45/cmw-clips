@@ -1,4 +1,4 @@
-# Job queue — updated 2026-12-14
+# Job queue — updated 2026-12-15
 
 42 roles waiting. Run `python jobhunt/apply_assist.py` to open and pre-fill them, then solve the captcha and press Submit yourself.
 
@@ -50,5 +50,6 @@
 <details><summary>Boards that failed this run</summary>
 
 - lever/mistral: HTTP Error 404: Not Found
+- ashby/airtable: HTTP Error 404: Not Found
 
 </details>
