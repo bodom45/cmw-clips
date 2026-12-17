@@ -1,17 +1,16 @@
-# Job queue — updated 2026-12-16
+# Job queue — updated 2026-12-17
 
-43 roles waiting. Run `python jobhunt/apply_assist.py` to open and pre-fill them, then solve the captcha and press Submit yourself.
+42 roles waiting. Run `python jobhunt/apply_assist.py` to open and pre-fill them, then solve the captcha and press Submit yourself.
 
 | Fit | New | Company | Role | Location | Top pay | Apply |
 |---|---|---|---|---|---|---|
 | 96 |  | samsara | Digital Customer Success Manager, AI & Automation | Remote - Austin; Remote - CA; Remote - C | $160,200 | [apply](https://www.samsara.com/company/careers/roles/8306612?gh_jid=8306612) |
 | 88 |  | samsara | Director, GTM AI Engineering | Remote - US | $325,000 | [apply](https://www.samsara.com/company/careers/roles/8261007?gh_jid=8261007) |
 | 88 |  | samsara | Director, AI Product Management (GTM) | Remote - US | $280,500 | [apply](https://www.samsara.com/company/careers/roles/8300773?gh_jid=8300773) |
-| 88 |  | writer | Senior AI transformation lead (Central) | Chicago, IL / Austin, TX | $225,000 | [apply](https://jobs.ashbyhq.com/WRITER/02acc8ae-76ae-41c5-b5b0-f0b7d6bfd3fc/application) |
+| 88 | 🆕 | writer | Senior AI transformation lead (Central) | Chicago, IL / Austin, TX | $225,000 | [apply](https://jobs.ashbyhq.com/WRITER/92aff9c5-d635-4183-a1f3-709e785e8156/application) |
 | 88 |  | reddit | Manager, Business Risk and AI Automation | Remote - United States | $216,600 | [apply](https://job-boards.greenhouse.io/reddit/jobs/8395504) |
-| 88 |  | harvey | Senior AI Enablement Engineer, GTM | Remote | $210,500 | [apply](https://jobs.ashbyhq.com/harvey/d61a55d8-2480-40be-928d-e9f476ea76ce/application) |
 | 88 |  | writer | AI transformation lead (Central) | Chicago, IL / Austin, TX | $198,000 | [apply](https://jobs.ashbyhq.com/WRITER/bb04804e-6332-4a89-8651-b962ca529fd7/application) |
-| 88 |  | writer | AI deployment engineer (Central) | Chicago, IL / Austin, TX | $184,000 | [apply](https://jobs.ashbyhq.com/WRITER/6ac02771-059b-490b-960b-f5616f255b65/application) |
+| 88 | 🆕 | writer | AI deployment engineer (Central) | Chicago, IL / Austin, TX | $184,000 | [apply](https://jobs.ashbyhq.com/WRITER/2236b10d-5bd1-4968-89b9-9a1c3d17857a/application) |
 | 88 |  | samsara | AI Engineer, Customer Success | Remote - Austin; Remote - CA; Remote - C | $160,200 | [apply](https://www.samsara.com/company/careers/roles/8024110?gh_jid=8024110) |
 | 88 |  | twilio | RevOps Business Automation Manager (AI Workflows & GTM Systems) | Remote - US | not listed | [apply](https://job-boards.greenhouse.io/twilio/jobs/8460569) |
 | 80 |  | openai | Cyber Partner Applied AI Architect | Washington, DC / US - Remote | $375,000 | [apply](https://jobs.ashbyhq.com/openai/aa22d0b6-38e9-4853-aff6-bc891ccc9747/application) |
@@ -37,7 +36,7 @@
 | 70 |  | cresta | AI Success Manager  | United States (Remote) | $215,000 | [apply](https://job-boards.greenhouse.io/cresta/jobs/4675710008) |
 | 70 |  | deepgram | People AI Operations Specialist | USA - Remote / San Francisco, CA / Ann A | $150,000 | [apply](https://jobs.ashbyhq.com/Deepgram/dbf72159-6a8f-4825-ae7c-124cfda76de4/application) |
 | 70 |  | supabase | Partner Solutions Architect, AI Builder  | Remote, AMER | not listed | [apply](https://jobs.ashbyhq.com/supabase/282d1dfb-b162-4ce4-a938-c4b2173230e0/application) |
-| 68 | 🆕 | affirm | Staff Software Engineer, Backend (AI Enablement) | Remote US | $290,000 | [apply](https://job-boards.greenhouse.io/affirm/jobs/8223487003) |
+| 68 |  | affirm | Staff Software Engineer, Backend (AI Enablement) | Remote US | $290,000 | [apply](https://job-boards.greenhouse.io/affirm/jobs/8223487003) |
 | 63 |  | anthropic | AI Outcomes Manager, Strategic Tech | Austin, TX; Chicago, IL; New York City,  | $320,000 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5082455008) |
 | 63 |  | anthropic | AI Outcomes Manager, Industries | Austin, TX; Chicago, IL; New York City,  | $265,000 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5068570008) |
 | 63 |  | anthropic | AI Outcomes Manager, Financial Services | Austin, TX; Chicago, IL; San Francisco,  | $265,000 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5391062008) |
