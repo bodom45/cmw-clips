@@ -1,19 +1,18 @@
-# Job queue — updated 2026-12-17
+# Job queue — updated 2026-12-18
 
-42 roles waiting. Run `python jobhunt/apply_assist.py` to open and pre-fill them, then solve the captcha and press Submit yourself.
+41 roles waiting. Run `python jobhunt/apply_assist.py` to open and pre-fill them, then solve the captcha and press Submit yourself.
 
 | Fit | New | Company | Role | Location | Top pay | Apply |
 |---|---|---|---|---|---|---|
 | 96 |  | samsara | Digital Customer Success Manager, AI & Automation | Remote - Austin; Remote - CA; Remote - C | $160,200 | [apply](https://www.samsara.com/company/careers/roles/8306612?gh_jid=8306612) |
 | 88 |  | samsara | Director, GTM AI Engineering | Remote - US | $325,000 | [apply](https://www.samsara.com/company/careers/roles/8261007?gh_jid=8261007) |
 | 88 |  | samsara | Director, AI Product Management (GTM) | Remote - US | $280,500 | [apply](https://www.samsara.com/company/careers/roles/8300773?gh_jid=8300773) |
-| 88 | 🆕 | writer | Senior AI transformation lead (Central) | Chicago, IL / Austin, TX | $225,000 | [apply](https://jobs.ashbyhq.com/WRITER/92aff9c5-d635-4183-a1f3-709e785e8156/application) |
+| 88 |  | writer | Senior AI transformation lead (Central) | Chicago, IL / Austin, TX | $225,000 | [apply](https://jobs.ashbyhq.com/WRITER/92aff9c5-d635-4183-a1f3-709e785e8156/application) |
 | 88 |  | reddit | Manager, Business Risk and AI Automation | Remote - United States | $216,600 | [apply](https://job-boards.greenhouse.io/reddit/jobs/8395504) |
 | 88 |  | writer | AI transformation lead (Central) | Chicago, IL / Austin, TX | $198,000 | [apply](https://jobs.ashbyhq.com/WRITER/bb04804e-6332-4a89-8651-b962ca529fd7/application) |
-| 88 | 🆕 | writer | AI deployment engineer (Central) | Chicago, IL / Austin, TX | $184,000 | [apply](https://jobs.ashbyhq.com/WRITER/2236b10d-5bd1-4968-89b9-9a1c3d17857a/application) |
+| 88 |  | writer | AI deployment engineer (Central) | Chicago, IL / Austin, TX | $184,000 | [apply](https://jobs.ashbyhq.com/WRITER/2236b10d-5bd1-4968-89b9-9a1c3d17857a/application) |
 | 88 |  | samsara | AI Engineer, Customer Success | Remote - Austin; Remote - CA; Remote - C | $160,200 | [apply](https://www.samsara.com/company/careers/roles/8024110?gh_jid=8024110) |
 | 88 |  | twilio | RevOps Business Automation Manager (AI Workflows & GTM Systems) | Remote - US | not listed | [apply](https://job-boards.greenhouse.io/twilio/jobs/8460569) |
-| 80 |  | openai | Cyber Partner Applied AI Architect | Washington, DC / US - Remote | $375,000 | [apply](https://jobs.ashbyhq.com/openai/aa22d0b6-38e9-4853-aff6-bc891ccc9747/application) |
 | 80 |  | openai | Applied AI Delivery Lead | US - Remote | $335,000 | [apply](https://jobs.ashbyhq.com/openai/2c531790-726c-4d39-b3bd-900c59a09a4d/application) |
 | 80 |  | samsara | Senior Manager, Software Engineering - AI Developer Productivity (Dev Agents and SRE AI) | Remote - US | $290,000 | [apply](https://www.samsara.com/company/careers/roles/8374911?gh_jid=8374911) |
 | 80 |  | cresta | Forward Deployed Product Manager, AI Agent | United States (Remote) | $280,000 | [apply](https://job-boards.greenhouse.io/cresta/jobs/4738837008) |
