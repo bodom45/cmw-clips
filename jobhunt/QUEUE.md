@@ -1,6 +1,6 @@
-# Job queue — updated 2026-12-18
+# Job queue — updated 2026-12-19
 
-41 roles waiting. Run `python jobhunt/apply_assist.py` to open and pre-fill them, then solve the captcha and press Submit yourself.
+43 roles waiting. Run `python jobhunt/apply_assist.py` to open and pre-fill them, then solve the captcha and press Submit yourself.
 
 | Fit | New | Company | Role | Location | Top pay | Apply |
 |---|---|---|---|---|---|---|
@@ -14,6 +14,7 @@
 | 88 |  | samsara | AI Engineer, Customer Success | Remote - Austin; Remote - CA; Remote - C | $160,200 | [apply](https://www.samsara.com/company/careers/roles/8024110?gh_jid=8024110) |
 | 88 |  | twilio | RevOps Business Automation Manager (AI Workflows & GTM Systems) | Remote - US | not listed | [apply](https://job-boards.greenhouse.io/twilio/jobs/8460569) |
 | 80 |  | openai | Applied AI Delivery Lead | US - Remote | $335,000 | [apply](https://jobs.ashbyhq.com/openai/2c531790-726c-4d39-b3bd-900c59a09a4d/application) |
+| 80 | 🆕 | openai | Applied AI Delivery Lead (Spanish-Speaking) - US Remote | US - Remote | $335,000 | [apply](https://jobs.ashbyhq.com/openai/47664555-5e33-4232-803d-db45dc10e7d1/application) |
 | 80 |  | samsara | Senior Manager, Software Engineering - AI Developer Productivity (Dev Agents and SRE AI) | Remote - US | $290,000 | [apply](https://www.samsara.com/company/careers/roles/8374911?gh_jid=8374911) |
 | 80 |  | cresta | Forward Deployed Product Manager, AI Agent | United States (Remote) | $280,000 | [apply](https://job-boards.greenhouse.io/cresta/jobs/4738837008) |
 | 80 |  | openai | Applied AI Engineer, Enterprise | San Francisco / New York City / Mountain | $278,000 | [apply](https://jobs.ashbyhq.com/openai/01091aed-427d-4e10-8cdb-fb500cf55bb9/application) |
@@ -34,8 +35,9 @@
 | 70 |  | reddit | Product Manager, AI Foundations | Remote - United States | $365,100 | [apply](https://job-boards.greenhouse.io/reddit/jobs/8367400) |
 | 70 |  | cresta | AI Success Manager  | United States (Remote) | $215,000 | [apply](https://job-boards.greenhouse.io/cresta/jobs/4675710008) |
 | 70 |  | deepgram | People AI Operations Specialist | USA - Remote / San Francisco, CA / Ann A | $150,000 | [apply](https://jobs.ashbyhq.com/Deepgram/dbf72159-6a8f-4825-ae7c-124cfda76de4/application) |
-| 70 |  | supabase | Partner Solutions Architect, AI Builder  | Remote, AMER | not listed | [apply](https://jobs.ashbyhq.com/supabase/282d1dfb-b162-4ce4-a938-c4b2173230e0/application) |
+| 70 |  | supabase | Partner Solutions Engineer, AI Builder  | Remote, AMER | not listed | [apply](https://jobs.ashbyhq.com/supabase/282d1dfb-b162-4ce4-a938-c4b2173230e0/application) |
 | 68 |  | affirm | Staff Software Engineer, Backend (AI Enablement) | Remote US | $290,000 | [apply](https://job-boards.greenhouse.io/affirm/jobs/8223487003) |
+| 68 | 🆕 | cresta | Principal Solutions Engineer, AI Agent | United States (Remote) | $270,000 | [apply](https://job-boards.greenhouse.io/cresta/jobs/5397262008) |
 | 63 |  | anthropic | AI Outcomes Manager, Strategic Tech | Austin, TX; Chicago, IL; New York City,  | $320,000 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5082455008) |
 | 63 |  | anthropic | AI Outcomes Manager, Industries | Austin, TX; Chicago, IL; New York City,  | $265,000 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5068570008) |
 | 63 |  | anthropic | AI Outcomes Manager, Financial Services | Austin, TX; Chicago, IL; San Francisco,  | $265,000 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5391062008) |
