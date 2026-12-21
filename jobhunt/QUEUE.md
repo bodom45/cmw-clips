@@ -1,6 +1,6 @@
-# Job queue — updated 2026-12-20
+# Job queue — updated 2026-12-21
 
-43 roles waiting. Run `python jobhunt/apply_assist.py` to open and pre-fill them, then solve the captcha and press Submit yourself.
+42 roles waiting. Run `python jobhunt/apply_assist.py` to open and pre-fill them, then solve the captcha and press Submit yourself.
 
 | Fit | New | Company | Role | Location | Top pay | Apply |
 |---|---|---|---|---|---|---|
@@ -32,7 +32,6 @@
 | 80 |  | cresta | Senior Technical Product Marketing Manager, AI Agent | New York, United, States (Hybrid); San F | $150,000 | [apply](https://job-boards.greenhouse.io/cresta/jobs/5460669008) |
 | 80 |  | supabase | Head of AI Native Operations | Remote, Global | not listed | [apply](https://jobs.ashbyhq.com/supabase/9c04bc60-78a1-4529-950d-4704ab475764/application) |
 | 76 |  | anthropic | Staff Software Engineer, GTM AI Engineering  | Remote-Friendly (Travel-Required) | San  | $405,000 | [apply](https://job-boards.greenhouse.io/anthropic/jobs/5390966008) |
-| 70 |  | reddit | Product Manager, AI Foundations | Remote - United States | $365,100 | [apply](https://job-boards.greenhouse.io/reddit/jobs/8367400) |
 | 70 |  | cresta | AI Success Manager  | United States (Remote) | $215,000 | [apply](https://job-boards.greenhouse.io/cresta/jobs/4675710008) |
 | 70 |  | deepgram | People AI Operations Specialist | USA - Remote / San Francisco, CA / Ann A | $150,000 | [apply](https://jobs.ashbyhq.com/Deepgram/dbf72159-6a8f-4825-ae7c-124cfda76de4/application) |
 | 70 |  | supabase | Partner Solutions Engineer, AI Builder  | Remote, AMER | not listed | [apply](https://jobs.ashbyhq.com/supabase/282d1dfb-b162-4ce4-a938-c4b2173230e0/application) |
